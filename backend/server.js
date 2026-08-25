@@ -37,6 +37,7 @@ const PORT =
 const allowedOrigins = [
   process.env.FRONTEND_URL,
   "http://localhost:5173",
+  "https://maleknaab.github.io",
 ].filter(Boolean);
 
 

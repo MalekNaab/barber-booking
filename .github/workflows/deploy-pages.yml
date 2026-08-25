@@ -35,6 +35,8 @@ jobs:
 
       - name: Build frontend
         working-directory: frontend
+        env:
+          VITE_API_URL: https://barber-booking-api-luod.onrender.com
         run: npm run build
 
       - name: Setup Pages
