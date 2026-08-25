@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+ï»¿import { useMemo, useState } from "react";
 import axios from "axios";
 
 const API_URL =
@@ -348,7 +348,7 @@ function BookingSection() {
                       {item.duration} minutes
                     </p>
 
-                    <strong>£{item.price}</strong>
+                    <strong>Â£{item.price}</strong>
 
                     <div className="selection-check">
                       <i className="bi bi-check-lg"></i>
@@ -736,7 +736,7 @@ function BookingSection() {
 
                   <div className="booking-total">
                     <span>Total</span>
-                    <strong>£{service.price}</strong>
+                    <strong>Â£{service.price}</strong>
                   </div>
 
                 </div>
@@ -867,3 +867,4 @@ function BookingSection() {
 }
 
 export default BookingSection;
+

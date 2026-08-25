@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+ï»¿import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -7,28 +7,28 @@ gsap.registerPlugin(ScrollTrigger);
 const services = [
   {
     title: "Haircut",
-    price: "£25",
+    price: "Â£25",
     description: "Classic and modern cuts tailored to your style.",
     image:
       "https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=1200&q=85",
   },
   {
     title: "Skin Fade",
-    price: "£30",
+    price: "Â£30",
     description: "Clean high, mid or low fades with a sharp finish.",
     image:
       "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=1200&q=85",
   },
   {
     title: "Beard Trim",
-    price: "£15",
+    price: "Â£15",
     description: "Shape, line-up and beard maintenance.",
     image:
       "https://images.unsplash.com/photo-1621607512214-68297480165e?auto=format&fit=crop&w=1200&q=85",
   },
   {
     title: "Haircut + Beard",
-    price: "£40",
+    price: "Â£40",
     description: "A complete premium cut and beard finish.",
     image:
       "https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=1200&q=85",
@@ -135,3 +135,4 @@ function ServicesSection() {
 }
 
 export default ServicesSection;
+

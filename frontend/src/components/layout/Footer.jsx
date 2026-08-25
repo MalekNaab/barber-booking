@@ -1,4 +1,4 @@
-function Footer() {
+﻿function Footer() {
   return (
     <footer className="main-footer">
 
@@ -77,7 +77,7 @@ function Footer() {
       <div className="footer-bottom">
 
         <span>
-          � 2026 The Fade Barbershop
+          © 2026 The Fade Barbershop
         </span>
 
         <div>
@@ -96,3 +96,4 @@ function Footer() {
 }
 
 export default Footer;
+
