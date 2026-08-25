@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap");
+
+:root {
+  --black: #060606;
+  --dark: #0b0b0b;
+  --dark-soft: #111111;
+
+  --white: #f5f3ed;
+  --muted: #b7b3aa;
+
+  --gold: #c8a56a;
+  --gold-light: #dfc28f;
+
+  --border: rgba(255, 255, 255, 0.14);
+
+  --heading-font: "Barlow Condensed", sans-serif;
+  --body-font: "Inter", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+
+  background: var(--black);
+  color: var(--white);
+
+  font-family: var(--body-font);
+
+  -webkit-font-smoothing: antialiased;
+}
+
+body,
+button,
+input,
+textarea {
+  font-family: var(--body-font);
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  border: 0;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--black);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353535;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}

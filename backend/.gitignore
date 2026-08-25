@@ -1,0 +1,11 @@
+node_modules/
+
+.env
+.env.*
+!.env.example
+
+google-service-account.json
+
+*.log
+dist/
+coverage/
