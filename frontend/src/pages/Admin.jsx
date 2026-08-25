@@ -355,7 +355,7 @@ function Admin() {
         <div className="admin-header-actions">
 
           <a
-            href="/"
+            href="#/"
             className="admin-site-link"
           >
             View Website
