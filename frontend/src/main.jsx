@@ -3,6 +3,10 @@ import ReactDOM from "react-dom/client";
 import { HashRouter } from "react-router-dom";
 
 import App from "./App";
+import "swiper/css";
+import "swiper/css/effect-fade";
+import "swiper/css/navigation";
+
 
 import "./styles/global.css";
 import "./styles/home.css";

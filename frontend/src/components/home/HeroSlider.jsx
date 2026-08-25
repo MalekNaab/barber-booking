@@ -17,7 +17,7 @@ const slides = [
     description:
       "Precision cuts, modern styling and premium service built around you.",
     image:
-      "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2200&q=90"
+      "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=78"
   },
 
   {
@@ -28,7 +28,7 @@ const slides = [
     description:
       "Classic cuts, skin fades and sharp finishes from barbers who care about every detail.",
     image:
-      "https://images.unsplash.com/photo-1593702288056-f4c6c1fc1568?auto=format&fit=crop&w=2200&q=90"
+      "https://images.unsplash.com/photo-1593702288056-f4c6c1fc1568?auto=format&fit=crop&w=1600&q=78"
   },
 
   {
@@ -39,7 +39,7 @@ const slides = [
     description:
       "Choose your service, select your barber and book your appointment in minutes.",
     image:
-      "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=2200&q=90"
+      "https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1600&q=78"
   }
 ];
 
@@ -55,14 +55,14 @@ function HeroSlider() {
         fadeEffect={{
           crossFade: true
         }}
-        speed={1300}
+        speed={850}
         loop={true}
         navigation={{
           nextEl: ".hero-next",
           prevEl: ".hero-prev"
         }}
         autoplay={{
-          delay: 6500,
+          delay: 5200,
           disableOnInteraction: false
         }}
         onSlideChange={(swiper) => {

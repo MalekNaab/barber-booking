@@ -200,3 +200,42 @@
 
   transform: rotate(-45deg);
 }
+
+/* =========================================================
+   FRONTEND POLISH - NAVBAR
+========================================================= */
+
+.main-navbar {
+  height: 82px;
+
+  background: rgba(6, 6, 6, 0.08);
+
+  transform: translateZ(0);
+  backface-visibility: hidden;
+
+  transition:
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.main-navbar.navbar-scrolled {
+  height: 82px;
+
+  background: rgba(6, 6, 6, 0.96);
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  border-bottom-color:
+    rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 10px 35px rgba(0, 0, 0, 0.28);
+}
+
+.navbar-inner {
+  max-width: 1680px;
+  margin-left: auto;
+  margin-right: auto;
+}

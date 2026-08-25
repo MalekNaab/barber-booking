@@ -1,10 +1,5 @@
-import { useEffect, useRef } from "react";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-
-gsap.registerPlugin(ScrollTrigger);
 
 const reviews = [
   {
@@ -30,39 +25,8 @@ const reviews = [
 ];
 
 function ReviewsSection() {
-  const sectionRef = useRef(null);
-
-  useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".reviews-heading > *", {
-        y: 60,
-        opacity: 0,
-        duration: 0.9,
-        stagger: 0.12,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".reviews-heading",
-          start: "top 82%",
-        },
-      });
-
-      gsap.from(".reviews-slider-wrap", {
-        y: 70,
-        opacity: 0,
-        duration: 1,
-        ease: "power3.out",
-        scrollTrigger: {
-          trigger: ".reviews-slider-wrap",
-          start: "top 82%",
-        },
-      });
-    }, sectionRef);
-
-    return () => ctx.revert();
-  }, []);
-
   return (
-    <section className="reviews-section" ref={sectionRef}>
+    <section className="reviews-section">
 
       <div className="reviews-heading">
 
@@ -80,6 +44,7 @@ function ReviewsSection() {
         </div>
 
         <div className="reviews-score">
+
           <strong>4.9</strong>
 
           <div>
@@ -91,8 +56,11 @@ function ReviewsSection() {
               <i className="bi bi-star-fill"></i>
             </div>
 
-            <span>Based on client feedback</span>
+            <span>
+              Based on client feedback
+            </span>
           </div>
+
         </div>
 
       </div>
@@ -101,21 +69,22 @@ function ReviewsSection() {
 
         <Swiper
           modules={[Autoplay]}
+          slidesPerView={1}
           spaceBetween={20}
           loop={true}
-          speed={900}
+          speed={650}
+          watchOverflow={true}
           autoplay={{
-            delay: 4000,
+            delay: 4200,
             disableOnInteraction: false,
+            pauseOnMouseEnter: true,
           }}
           breakpoints={{
-            0: {
-              slidesPerView: 1,
-            },
-            760: {
+            700: {
               slidesPerView: 2,
             },
-            1150: {
+
+            1100: {
               slidesPerView: 3,
             },
           }}
@@ -123,7 +92,9 @@ function ReviewsSection() {
 
           {reviews.map((review, index) => (
 
-            <SwiperSlide key={`${review.name}-${index}`}>
+            <SwiperSlide
+              key={`${review.name}-${index}`}
+            >
 
               <article className="review-card">
 
@@ -138,12 +109,18 @@ function ReviewsSection() {
                 </div>
 
                 <div className="review-stars">
-                  {[...Array(review.rating)].map((_, starIndex) => (
-                    <i
-                      className="bi bi-star-fill"
-                      key={starIndex}
-                    ></i>
-                  ))}
+
+                  {[...Array(review.rating)].map(
+                    (_, starIndex) => (
+
+                      <i
+                        className="bi bi-star-fill"
+                        key={starIndex}
+                      ></i>
+
+                    )
+                  )}
+
                 </div>
 
                 <p>
