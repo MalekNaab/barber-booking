@@ -189,7 +189,7 @@ function AdminLogin() {
 
 
           <a
-            href="/"
+            href="#/"
             className="admin-login-back"
           >
             <i className="bi bi-arrow-left"></i>
