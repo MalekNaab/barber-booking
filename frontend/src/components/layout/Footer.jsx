@@ -1,4 +1,4 @@
-﻿function Footer() {
+function Footer() {
   return (
     <footer className="main-footer">
 
@@ -91,7 +91,24 @@
 
       </div>
 
-    </footer>
+    
+        <a
+          href="#/admin"
+          style={{
+            display: "inline-block",
+            marginTop: "20px",
+            padding: "12px 20px",
+            border: "1px solid #c9a96e",
+            color: "#c9a96e",
+            textDecoration: "none",
+            fontSize: "12px",
+            letterSpacing: "2px",
+            textTransform: "uppercase"
+          }}
+        >
+          Admin Dashboard
+        </a>
+</footer>
   );
 }
 
